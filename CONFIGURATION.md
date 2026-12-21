@@ -96,8 +96,8 @@ Under `[search]`:
 * `query_minimum_term_idf_minimum_object_count` (type: _integer_, allowed: numbers, default: `100`) — Minimum number of objects in a bucket for `query_minimum_term_idf_default` to be taken into account.
 * `suggest_limit_default` (type: _integer_, allowed: numbers, default: `5`) — Default suggested words limit for a suggest command (if the LIMIT command modifier is not used when issuing a SUGGEST command)
 * `suggest_limit_maximum` (type: _integer_, allowed: numbers, default: `20`) — Maximum suggested words limit for a suggest command (if the LIMIT command modifier is being used when issuing a SUGGEST command)
-* `list_limit_default` (type: _integer_, allowed: numbers, default: `100`) — Default listed words limit for a list command (if the LIMIT command modifier is not used when issuing a LIST command)
-* `list_limit_maximum` (type: _integer_, allowed: numbers, default: `500`) — Maximum listed words limit for a list command (if the LIMIT command modifier is being used when issuing a LIST command)
+* `list_limit_default` (type: _integer_, allowed: numbers, default: `100`) — Default number of words per `LIST` or object IDs per `LISTO` when `LIMIT` is omitted
+* `list_limit_maximum` (type: _integer_, allowed: numbers, default: `500`) — Maximum number of words per `LIST` or object IDs per `LISTO`
 
 ### KV store configuration
 
