@@ -1,0 +1,19 @@
+core/src/store/kv/mod.rs
+  s_4273718c4b701d::t_1a56b3f68ccd03 118-133,177-190
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5969d01ebc0ab0382684d410c03aa5eab09067ab",
+  "prompts": {},
+  "sessions": {
+    "s_4273718c4b701d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11f69-2fe6-7262-afaf-dd69cc934ed0",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>"
+    }
+  }
+}
