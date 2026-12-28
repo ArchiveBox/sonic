@@ -12,6 +12,11 @@ concurrency:
   group: sonic
   cancel-in-progress: true
 
+env:
+  # Use a separate key pair to identify AWS activity from this repository.
+  AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID_SONIC }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY_SONIC }}
+
 jobs:
   build:
     if: github.repository == 'ArchiveBox/sonic'

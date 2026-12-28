@@ -26,6 +26,9 @@ on:
 name: Lint and test
 
 env:
+  # Use a separate key pair to identify AWS activity from this repository.
+  AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID_SONIC }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY_SONIC }}
   DEFAULT_RUST_TOOLCHAIN: &default_rust_toolchain stable
   DEFAULT_RUNNER: &default_runner ubuntu-24.04
 
